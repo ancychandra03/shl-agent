@@ -4,4 +4,4 @@ __pycache__/
 .env
 scraper/.cache/
 scraper/debug_page1.html
-replay_results.json
+trace_replay_results.json
