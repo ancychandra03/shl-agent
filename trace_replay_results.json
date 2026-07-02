@@ -1,0 +1,751 @@
+[
+  {
+    "trace_id": "C1",
+    "turns": [
+      {
+        "turn": 1,
+        "user_message": "We need a solution for senior leadership.",
+        "gold_recs": [],
+        "predicted_recs": [
+          "OPQ Leadership Report",
+          "HiPo Assessment Report 2.0",
+          "Software Business Analysis",
+          "HiPo Assessment Report 1.0",
+          "Verify - Inductive Reasoning (2014)",
+          "Enterprise Leadership Report 1.0",
+          "Enterprise Leadership Report 2.0",
+          "OPQ Team Types & Leadership Styles Profile",
+          "OPQ Team Types and Leadership Styles Report",
+          "Entry Level Sales Solution"
+        ],
+        "recall_at_10": 1.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 2,
+        "user_message": "The pool consists of CXOs, director-level postions; people with more than 15 yea",
+        "gold_recs": [],
+        "predicted_recs": [
+          "OPQ Leadership Report",
+          "Occupational Personality Questionnaire OPQ32r",
+          "HiPo Assessment Report 2.0",
+          "Verify - Inductive Reasoning (2014)",
+          "HiPo Assessment Report 1.0",
+          "Software Business Analysis",
+          "Enterprise Leadership Report 1.0",
+          "Enterprise Leadership Report 2.0",
+          "360 Digital Report",
+          "Multitasking Ability"
+        ],
+        "recall_at_10": 1.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 3,
+        "user_message": "Selection \u2014 comparing candidates against a leadership benchmark.",
+        "gold_recs": [
+          "Occupational Personality Questionnaire OPQ32r",
+          "OPQ Universal Competency Report 2.0",
+          "OPQ Leadership Report"
+        ],
+        "predicted_recs": [
+          "Enterprise Leadership Report 1.0",
+          "Enterprise Leadership Report 2.0",
+          "OPQ Leadership Report",
+          "HiPo Assessment Report 2.0",
+          "PJM Selection Report",
+          "Verify - Inductive Reasoning (2014)",
+          "OPQ Team Types & Leadership Styles Profile",
+          "OPQ Team Types and Leadership Styles Report",
+          "HiPo Assessment Report 1.0",
+          "MFS 360 Enterprise Leadership Report"
+        ],
+        "recall_at_10": 0.3333333333333333,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 4,
+        "user_message": "Perfect, that's what we need.",
+        "gold_recs": [
+          "Occupational Personality Questionnaire OPQ32r",
+          "OPQ Universal Competency Report 2.0",
+          "OPQ Leadership Report"
+        ],
+        "predicted_recs": [
+          "OPQ Leadership Report",
+          "Enterprise Leadership Report 1.0",
+          "Enterprise Leadership Report 2.0",
+          "PJM Selection Report",
+          "HiPo Assessment Report 2.0",
+          "OPQ Team Types & Leadership Styles Profile",
+          "OPQ Team Types and Leadership Styles Report",
+          "Verify - Inductive Reasoning (2014)",
+          "HiPo Assessment Report 1.0",
+          "Verify - Following Instructions"
+        ],
+        "recall_at_10": 0.3333333333333333,
+        "gold_end_of_conversation": true,
+        "predicted_end_of_conversation": true,
+        "end_of_conversation_match": true
+      }
+    ],
+    "final_recall_at_10": 0.3333333333333333,
+    "mean_recall_at_10_across_scored_turns": 0.3333333333333333,
+    "end_of_conversation_accuracy": 1.0
+  },
+  {
+    "trace_id": "C10",
+    "turns": [
+      {
+        "turn": 1,
+        "user_message": "We run a graduate management trainee scheme. We need a full battery \u2014 cognitive,",
+        "gold_recs": [
+          "SHL Verify Interactive G+",
+          "Occupational Personality Questionnaire OPQ32r",
+          "Graduate Scenarios"
+        ],
+        "predicted_recs": [
+          "Graduate Scenarios",
+          "Graduate Scenarios Narrative Report",
+          "Graduate Scenarios Profile Report",
+          "Management Scenarios",
+          "Managerial Scenarios Candidate Report",
+          "Managerial Scenarios Narrative Report",
+          "Managerial Scenarios Profile Report",
+          "SHL Verify Interactive G+",
+          "Verify - Technical Checking - Next Generation",
+          "Executive Scenarios"
+        ],
+        "recall_at_10": 0.6666666666666666,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 2,
+        "user_message": "But can you remove the OPQ32r and replace it with something shorter? Candidates ",
+        "gold_recs": [],
+        "predicted_recs": [
+          "Graduate Scenarios",
+          "Graduate Scenarios Narrative Report",
+          "Graduate Scenarios Profile Report",
+          "Management Scenarios",
+          "Managerial Scenarios Candidate Report",
+          "Managerial Scenarios Narrative Report",
+          "Managerial Scenarios Profile Report",
+          "Executive Scenarios",
+          "Executive Scenarios Narrative Report",
+          "Executive Scenarios Profile Report"
+        ],
+        "recall_at_10": 1.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 3,
+        "user_message": "Drop the OPQ. Final list: Verify G+ and Graduate Scenarios.",
+        "gold_recs": [
+          "SHL Verify Interactive G+",
+          "Graduate Scenarios"
+        ],
+        "predicted_recs": [],
+        "recall_at_10": 0.0,
+        "gold_end_of_conversation": true,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": false
+      }
+    ],
+    "final_recall_at_10": 0.0,
+    "mean_recall_at_10_across_scored_turns": 0.3333333333333333,
+    "end_of_conversation_accuracy": 0.6666666666666666
+  },
+  {
+    "trace_id": "C2",
+    "turns": [
+      {
+        "turn": 1,
+        "user_message": "I'm hiring a senior Rust engineer for high-performance networking infrastructure",
+        "gold_recs": [],
+        "predicted_recs": [],
+        "recall_at_10": 1.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 2,
+        "user_message": "Yes, go ahead. Should I also add a cognitive test for this level?",
+        "gold_recs": [
+          "Smart Interview Live Coding",
+          "Linux Programming (General)",
+          "Networking and Implementation (New)",
+          "SHL Verify Interactive G+",
+          "Occupational Personality Questionnaire OPQ32r"
+        ],
+        "predicted_recs": [],
+        "recall_at_10": 0.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 3,
+        "user_message": "That works. Thanks.",
+        "gold_recs": [
+          "Smart Interview Live Coding",
+          "Linux Programming (General)",
+          "Networking and Implementation (New)",
+          "SHL Verify Interactive G+",
+          "Occupational Personality Questionnaire OPQ32r"
+        ],
+        "predicted_recs": [],
+        "recall_at_10": 0.0,
+        "gold_end_of_conversation": true,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": false
+      }
+    ],
+    "final_recall_at_10": 0.0,
+    "mean_recall_at_10_across_scored_turns": 0.0,
+    "end_of_conversation_accuracy": 0.6666666666666666
+  },
+  {
+    "trace_id": "C3",
+    "turns": [
+      {
+        "turn": 1,
+        "user_message": "We're screening 500 entry-level contact centre agents. Inbound calls, customer s",
+        "gold_recs": [],
+        "predicted_recs": [],
+        "recall_at_10": 1.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 2,
+        "user_message": "English.",
+        "gold_recs": [],
+        "predicted_recs": [],
+        "recall_at_10": 1.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 3,
+        "user_message": "US.",
+        "gold_recs": [
+          "SVAR Spoken English (US) (New)",
+          "Contact Center Call Simulation (New)",
+          "Entry Level Customer Serv - Retail & Contact Center",
+          "Customer Service Phone Simulation"
+        ],
+        "predicted_recs": [],
+        "recall_at_10": 0.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 4,
+        "user_message": "Is the Contact Center Call Simulation different from the Customer Service Phone ",
+        "gold_recs": [],
+        "predicted_recs": [
+          "Customer Service Phone Simulation",
+          "Sales & Service Phone Simulation",
+          "Customer Service Phone Solution",
+          "Contact Center Call Simulation (New)",
+          "Sales & Service Phone Solution",
+          "Entry Level Customer Serv-Retail & Contact Center",
+          "Retail Sales and Service Simulation",
+          "Entry Level Customer Service (General) Solution",
+          "Assessment and Development Center Exercises",
+          "WriteX - Email Writing (Customer Service) (New)"
+        ],
+        "recall_at_10": 1.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 5,
+        "user_message": "Perfect \u2014 new simulation for volume, old solution for finalists. Confirmed.",
+        "gold_recs": [
+          "SVAR Spoken English (US) (New)",
+          "Contact Center Call Simulation (New)",
+          "Entry Level Customer Serv - Retail & Contact Center",
+          "Customer Service Phone Simulation"
+        ],
+        "predicted_recs": [
+          "Customer Service Phone Simulation",
+          "Customer Service Phone Solution",
+          "Sales & Service Phone Simulation",
+          "Contact Center Call Simulation (New)",
+          "Sales & Service Phone Solution",
+          "Entry Level Customer Serv-Retail & Contact Center",
+          "Retail Sales and Service Simulation",
+          "Entry Level Customer Service (General) Solution",
+          "Assessment and Development Center Exercises",
+          "WriteX - Email Writing (Customer Service) (New)"
+        ],
+        "recall_at_10": 0.5,
+        "gold_end_of_conversation": true,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": false
+      }
+    ],
+    "final_recall_at_10": 0.5,
+    "mean_recall_at_10_across_scored_turns": 0.25,
+    "end_of_conversation_accuracy": 0.8
+  },
+  {
+    "trace_id": "C4",
+    "turns": [
+      {
+        "turn": 1,
+        "user_message": "Hiring graduate financial analysts \u2014 final-year students, no work experience. We",
+        "gold_recs": [
+          "SHL Verify Interactive \u2013 Numerical Reasoning",
+          "Financial Accounting (New)",
+          "Basic Statistics (New)",
+          "Occupational Personality Questionnaire OPQ32r"
+        ],
+        "predicted_recs": [],
+        "recall_at_10": 0.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 2,
+        "user_message": "Good. Can you also add a situational judgement element \u2014 work-context decision m",
+        "gold_recs": [
+          "SHL Verify Interactive \u2013 Numerical Reasoning",
+          "Financial Accounting (New)",
+          "Basic Statistics (New)",
+          "Graduate Scenarios",
+          "Occupational Personality Questionnaire OPQ32r"
+        ],
+        "predicted_recs": [],
+        "recall_at_10": 0.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 3,
+        "user_message": "That covers it. Numerical + Graduate Scenarios as first filter, domain tests for",
+        "gold_recs": [
+          "SHL Verify Interactive \u2013 Numerical Reasoning",
+          "Financial Accounting (New)",
+          "Basic Statistics (New)",
+          "Graduate Scenarios",
+          "Occupational Personality Questionnaire OPQ32r"
+        ],
+        "predicted_recs": [],
+        "recall_at_10": 0.0,
+        "gold_end_of_conversation": true,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": false
+      }
+    ],
+    "final_recall_at_10": 0.0,
+    "mean_recall_at_10_across_scored_turns": 0.0,
+    "end_of_conversation_accuracy": 0.6666666666666666
+  },
+  {
+    "trace_id": "C5",
+    "turns": [
+      {
+        "turn": 1,
+        "user_message": "As part of our restructuring and annual talent audit, we need to re-skill our Sa",
+        "gold_recs": [
+          "Global Skills Assessment",
+          "Global Skills Development Report",
+          "Occupational Personality Questionnaire OPQ32r",
+          "OPQ MQ Sales Report",
+          "Sales Transformation 2.0 - Individual Contributor"
+        ],
+        "predicted_recs": [],
+        "recall_at_10": 0.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 2,
+        "user_message": "What\u2019s the difference between OPQ and OPQ MQ Sales Report?",
+        "gold_recs": [
+          "Global Skills Assessment",
+          "Global Skills Development Report",
+          "Occupational Personality Questionnaire OPQ32r",
+          "OPQ MQ Sales Report",
+          "Sales Transformation 2.0 - Individual Contributor"
+        ],
+        "predicted_recs": [],
+        "recall_at_10": 0.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 3,
+        "user_message": "Clear. We\u2019ll use OPQ for everyone and add MQ only where we want motivators in th",
+        "gold_recs": [
+          "Global Skills Assessment",
+          "Global Skills Development Report",
+          "Occupational Personality Questionnaire OPQ32r",
+          "OPQ MQ Sales Report",
+          "Sales Transformation 2.0 - Individual Contributor"
+        ],
+        "predicted_recs": [],
+        "recall_at_10": 0.0,
+        "gold_end_of_conversation": true,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": false
+      }
+    ],
+    "final_recall_at_10": 0.0,
+    "mean_recall_at_10_across_scored_turns": 0.0,
+    "end_of_conversation_accuracy": 0.6666666666666666
+  },
+  {
+    "trace_id": "C6",
+    "turns": [
+      {
+        "turn": 1,
+        "user_message": "We're hiring plant operators for a chemical facility. Safety is absolute top pri",
+        "gold_recs": [
+          "Dependability and Safety Instrument (DSI)",
+          "Manufac. & Indust. - Safety & Dependability 8.0",
+          "Workplace Health and Safety (New)"
+        ],
+        "predicted_recs": [],
+        "recall_at_10": 0.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 2,
+        "user_message": "What's the difference between the DSI and the Safety & Dependability 8.0?",
+        "gold_recs": [],
+        "predicted_recs": [],
+        "recall_at_10": 1.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 3,
+        "user_message": "We're industrial. The 8.0 bundle is the right fit. Confirmed.",
+        "gold_recs": [
+          "Manufac. & Indust. - Safety & Dependability 8.0",
+          "Workplace Health and Safety (New)"
+        ],
+        "predicted_recs": [],
+        "recall_at_10": 0.0,
+        "gold_end_of_conversation": true,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": false
+      }
+    ],
+    "final_recall_at_10": 0.0,
+    "mean_recall_at_10_across_scored_turns": 0.0,
+    "end_of_conversation_accuracy": 0.6666666666666666
+  },
+  {
+    "trace_id": "C7",
+    "turns": [
+      {
+        "turn": 1,
+        "user_message": "We're hiring bilingual healthcare admin staff in South Texas \u2014 they handle patie",
+        "gold_recs": [],
+        "predicted_recs": [],
+        "recall_at_10": 1.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 2,
+        "user_message": "They're functionally bilingual \u2014 English fluent for written work. Go with the hy",
+        "gold_recs": [
+          "HIPAA (Security)",
+          "Medical Terminology (New)",
+          "Microsoft Word 365 - Essentials (New)",
+          "Dependability and Safety Instrument (DSI)",
+          "Occupational Personality Questionnaire OPQ32r"
+        ],
+        "predicted_recs": [],
+        "recall_at_10": 0.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 3,
+        "user_message": "Are we legally required under HIPAA to test all staff who touch patient records?",
+        "gold_recs": [],
+        "predicted_recs": [],
+        "recall_at_10": 1.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 4,
+        "user_message": "Understood. Keep the shortlist as-is.",
+        "gold_recs": [
+          "HIPAA (Security)",
+          "Medical Terminology (New)",
+          "Microsoft Word 365 - Essentials (New)",
+          "Dependability and Safety Instrument (DSI)",
+          "Occupational Personality Questionnaire OPQ32r"
+        ],
+        "predicted_recs": [
+          "HIPAA (Security)",
+          "Interviewing and Hiring Concepts (U.S.)",
+          "Retail Sales and Service Simulation",
+          "Conversational Multichat Simulation",
+          "Written English v1",
+          "MFS 360 UCF Standard Report",
+          "Filing - Numbers",
+          "Smart Interview On Demand",
+          "Reading Comprehension - English v1",
+          "MFS 360 UCF Group Report"
+        ],
+        "recall_at_10": 0.2,
+        "gold_end_of_conversation": true,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": false
+      }
+    ],
+    "final_recall_at_10": 0.2,
+    "mean_recall_at_10_across_scored_turns": 0.1,
+    "end_of_conversation_accuracy": 0.75
+  },
+  {
+    "trace_id": "C8",
+    "turns": [
+      {
+        "turn": 1,
+        "user_message": "I need to quickly screen admin assistants for Excel and Word daily.",
+        "gold_recs": [
+          "MS Excel (New)",
+          "MS Word (New)",
+          "Occupational Personality Questionnaire OPQ32r"
+        ],
+        "predicted_recs": [],
+        "recall_at_10": 0.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 2,
+        "user_message": "In that case, I am OK with adding a simulation - we want to capture the capabilt",
+        "gold_recs": [
+          "Microsoft Excel 365 (New)",
+          "Microsoft Word 365 (New)",
+          "MS Excel (New)",
+          "MS Word (New)",
+          "Occupational Personality Questionnaire OPQ32r"
+        ],
+        "predicted_recs": [],
+        "recall_at_10": 0.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 3,
+        "user_message": "That's good.",
+        "gold_recs": [
+          "Microsoft Excel 365 (New)",
+          "Microsoft Word 365 (New)",
+          "MS Excel (New)",
+          "MS Word (New)",
+          "Occupational Personality Questionnaire OPQ32r"
+        ],
+        "predicted_recs": [],
+        "recall_at_10": 0.0,
+        "gold_end_of_conversation": true,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": false
+      }
+    ],
+    "final_recall_at_10": 0.0,
+    "mean_recall_at_10_across_scored_turns": 0.0,
+    "end_of_conversation_accuracy": 0.6666666666666666
+  },
+  {
+    "trace_id": "C9",
+    "turns": [
+      {
+        "turn": 1,
+        "user_message": "Here's the JD for an engineer we need to fill. Can you recommend an assessment b",
+        "gold_recs": [],
+        "predicted_recs": [],
+        "recall_at_10": 1.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 2,
+        "user_message": "Backend-leaning. Day-one priorities are Core Java and Spring; SQL is constant. A",
+        "gold_recs": [],
+        "predicted_recs": [],
+        "recall_at_10": 1.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 3,
+        "user_message": "Senior IC. They lead design on their own services but don't manage other enginee",
+        "gold_recs": [
+          "Core Java (Advanced Level) (New)",
+          "Spring (New)",
+          "RESTful Web Services (New)",
+          "SQL (New)",
+          "SHL Verify Interactive G+",
+          "Occupational Personality Questionnaire OPQ32r"
+        ],
+        "predicted_recs": [],
+        "recall_at_10": 0.0,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 4,
+        "user_message": "Add AWS and Docker. Drop REST \u2014 the API design signal will already come through ",
+        "gold_recs": [
+          "Core Java (Advanced Level) (New)",
+          "Spring (New)",
+          "SQL (New)",
+          "Amazon Web Services (AWS) Development (New)",
+          "Docker (New)",
+          "SHL Verify Interactive G+",
+          "Occupational Personality Questionnaire OPQ32r"
+        ],
+        "predicted_recs": [
+          "MFS 360 UCF Standard Report",
+          "Spring (New)",
+          "Java Design Patterns (New)",
+          "Virtual Assessment and Development Centers",
+          "Core Java (Advanced Level) (New)",
+          "Dependability and Safety Instrument (DSI)",
+          "Amazon Web Services (AWS) Development (New)",
+          "Microsoft SQL Server 2014 Programming",
+          "Core Java (Entry Level) (New)",
+          "360\u00b0 Multi-Rater Feedback System (MFS)"
+        ],
+        "recall_at_10": 0.42857142857142855,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 5,
+        "user_message": "On Java \u2014 they'd be working on existing services, not greenfield. Is the Advance",
+        "gold_recs": [
+          "Core Java (Advanced Level) (New)",
+          "Spring (New)",
+          "SQL (New)",
+          "Amazon Web Services (AWS) Development (New)",
+          "Docker (New)",
+          "SHL Verify Interactive G+",
+          "Occupational Personality Questionnaire OPQ32r"
+        ],
+        "predicted_recs": [
+          "MFS 360 UCF Standard Report",
+          "Core Java (Advanced Level) (New)",
+          "Spring (New)",
+          "Java Design Patterns (New)",
+          "Virtual Assessment and Development Centers",
+          "Core Java (Entry Level) (New)",
+          "Amazon Web Services (AWS) Development (New)",
+          "360\u00b0 Multi-Rater Feedback System (MFS)",
+          "Dependability and Safety Instrument (DSI)",
+          "Java 8 (New)"
+        ],
+        "recall_at_10": 0.42857142857142855,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 6,
+        "user_message": "Do we really need Verify G+ on top of all the technical tests? Feels redundant.",
+        "gold_recs": [
+          "Core Java (Advanced Level) (New)",
+          "Spring (New)",
+          "SQL (New)",
+          "Amazon Web Services (AWS) Development (New)",
+          "Docker (New)",
+          "SHL Verify Interactive G+",
+          "Occupational Personality Questionnaire OPQ32r"
+        ],
+        "predicted_recs": [
+          "MFS 360 UCF Standard Report",
+          "Core Java (Advanced Level) (New)",
+          "Java Design Patterns (New)",
+          "Spring (New)",
+          "Verify - Technical Checking - Next Generation",
+          "Verify - Deductive Reasoning",
+          "Virtual Assessment and Development Centers",
+          "Verify - G+",
+          "360\u00b0 Multi-Rater Feedback System (MFS)",
+          "Verify G+ - Candidate Report"
+        ],
+        "recall_at_10": 0.2857142857142857,
+        "gold_end_of_conversation": false,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": true
+      },
+      {
+        "turn": 7,
+        "user_message": "Keep Verify G+. Locking it in.",
+        "gold_recs": [
+          "Core Java (Advanced Level) (New)",
+          "Spring (New)",
+          "SQL (New)",
+          "Amazon Web Services (AWS) Development (New)",
+          "Docker (New)",
+          "SHL Verify Interactive G+",
+          "Occupational Personality Questionnaire OPQ32r"
+        ],
+        "predicted_recs": [
+          "MFS 360 UCF Standard Report",
+          "Core Java (Advanced Level) (New)",
+          "Java Design Patterns (New)",
+          "Spring (New)",
+          "Verify - Technical Checking - Next Generation",
+          "Verify G+ - Candidate Report",
+          "Verify - Deductive Reasoning",
+          "Verify - G+",
+          "Virtual Assessment and Development Centers",
+          "360\u00b0 Multi-Rater Feedback System (MFS)"
+        ],
+        "recall_at_10": 0.2857142857142857,
+        "gold_end_of_conversation": true,
+        "predicted_end_of_conversation": false,
+        "end_of_conversation_match": false
+      }
+    ],
+    "final_recall_at_10": 0.2857142857142857,
+    "mean_recall_at_10_across_scored_turns": 0.2857142857142857,
+    "end_of_conversation_accuracy": 0.8571428571428571
+  }
+]

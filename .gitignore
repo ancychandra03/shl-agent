@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+scraper/.cache/
+scraper/debug_page1.html
+replay_results.json
